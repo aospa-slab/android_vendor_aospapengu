@@ -7,5 +7,6 @@
   <include name="../platforms/kona.xml" />
 
   <remove-project name="AOSPA/android_hardware_qcom_audio" />
-  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="AOSPA/android_hardware_qcom_audio" remote="aospa" revision="vauxite-bengal" />
-</manifest>
+  <!--  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="aospa-pipa/android_hardware_qcom_audio" remote="aospa" revision="calcite-865"/>
+  -->
+  </manifest>

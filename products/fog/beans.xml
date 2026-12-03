@@ -9,15 +9,6 @@
  <remote name="fog"
                 fetch="https://github.com" clone-depth="1" />
 
-  <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="celerity" />
-  <!--<project path="system/bpf" name="pa-sanji/android_system_bpf" remote="github" revision="celerity" />-->
-  <project path="kernel/configs" name="aospa-pipa/android_kernel_configs" remote="fog" revision="calcite" />
-  <project path="hardware/interfaces" name="aospa-slab/android_hardware_interfaces" remote="fog" revision="calcite" />
-  <project path="device/qcom/common" name="aospa-slab/android_device_qcom_common" remote="fog" revision="pipa-port">
-    <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk" />
-  </project>
-  <project path="system/memory/libion" name="aospa-pipa/android_system_memory_libion" remote="fog" revision="calcite" />
-  <project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />
   <project path="device/xiaomi/fog" name="aospa-slab/device_fog" remote="fog" revision="calcite" />
   <project path="hardware/xiaomi" name="aospa-pipa/android_hardware_xiaomi" remote="fog" revision="calcite"/>
   <project path="kernel/xiaomi/fog" name="SourceLab081/greenforce" remote="fog" revision="fog_new_aospa" />

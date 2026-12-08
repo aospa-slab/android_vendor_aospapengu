@@ -9,9 +9,9 @@
  <remote name="fog"
                 fetch="https://github.com" clone-depth="1" />
 
-  <project path="device/xiaomi/fog" name="aospa-slab/device_fog" remote="fog" revision="calcite" />
+  <project path="device/xiaomi/fog" name="aospa-slab/device_fog" remote="fog" revision="calcite2" />
   <project path="hardware/xiaomi" name="aospa-pipa/android_hardware_xiaomi" remote="fog" revision="calcite"/>
-  <project path="kernel/xiaomi/fog" name="SourceLab081/greenforce" remote="fog" revision="fog_new_aospa" />
+  <project path="kernel/xiaomi/fog" name="aospa-slab/kernel_fog" remote="fog" revision="calcite-motregen" />
   <project path="vendor/nxp/opensource/halimpl" name="AOSPA/android_vendor_nxp_opensource_halimpl" remote="aospa" revision="uvite-SN100X-legacy" />
   <project path="vendor/nxp/opensource/hidlimpl" name="AOSPA/android_vendor_nxp_opensource_hidlimpl" remote="aospa" revision="uvite-SN100X-legacy" />
   <project path="vendor/xiaomi/fog" name="aospa-slab/vendor_fog" remote="fog" revision="calcite" clone-depth="1" />

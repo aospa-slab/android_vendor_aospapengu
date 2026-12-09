@@ -17,8 +17,8 @@ $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
 PTARGET_SUPPORTS_OMX_SERVICE := false
 TARGET_USES_BLUR := true    
-TARGET_USES_NQ_NFC := false
-TARGET_USES_ST_NFC := false
+#TARGET_USES_NQ_NFC := false
+#TARGET_USES_ST_NFC := false
 TARGET_DISABLES_GMS := true
 WITH_GMS := false
 

@@ -6,9 +6,6 @@
 <manifest>
   <include name="../platforms/bengal.xml" />
 
- <remote name="fog"
-                fetch="https://github.com" clone-depth="1" />
-
   <project path="device/xiaomi/fog" name="aospa-slab/device_fog" remote="fog" revision="calcite2" />
   <project path="hardware/xiaomi" name="aospa-pipa/android_hardware_xiaomi" remote="fog" revision="calcite"/>
   <project path="kernel/xiaomi/fog" name="aospa-slab/kernel_fog" remote="fog" revision="calcite-motregen" />

@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest>
-  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="aospa-pipa/android_hardware_qcom_audio" remote="fog" revision="calcite-865"/>
+  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="aospa-slab/android_hardware_qcom_audio" remote="fog" revision="calcite-865"/>
   <project path="hardware/qcom/display" name="aospa-pipa/android_hardware_qcom_display" remote="fog" revision="calcite-865"/>
   <project path="hardware/qcom/gps" name="AOSPA/android_hardware_qcom_gps" remote="fog" revision="vauxite-legacy-component"/>
   <project path="hardware/qcom/media" name="aospa-pipa/android_hardware_qcom_media" remote="fog" revision="calcite-865"/>

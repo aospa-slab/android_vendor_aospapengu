@@ -11,5 +11,5 @@
   <project path="kernel/xiaomi/fog" name="aospa-slab/kernel_fog" remote="fog" revision="calcite-motregen" />
   <project path="vendor/nxp/opensource/halimpl" name="AOSPA/android_vendor_nxp_opensource_halimpl" remote="aospa" revision="uvite-SN100X-legacy" />
   <project path="vendor/nxp/opensource/hidlimpl" name="AOSPA/android_vendor_nxp_opensource_hidlimpl" remote="aospa" revision="uvite-SN100X-legacy" />
-  <project path="vendor/xiaomi/fog" name="aospa-slab/vendor_fog" remote="fog" revision="calcite" clone-depth="1" />
+  <project path="vendor/xiaomi/fog" name="aospa-slab/vendor_fog" remote="fog" revision="calcite2" />
 </manifest>
